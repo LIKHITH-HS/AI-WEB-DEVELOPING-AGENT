@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LLM-Code-Assist
 
 A web-based IDE for generating and executing Python projects with AI assistance. Built with Flask and vanilla JavaScript.
@@ -64,3 +65,7 @@ The project uses a modern tech stack:
   - Secondary: #03dac6
   - Surface colors for layering
   - Success/Error states
+=======
+# AI-WEB-DEVELOPING-AGENT
+AI Web Development Agent - An intelligent assistant helps automate and streamline web development tasks. This tool leverages AI to generate,  deploy web applications with minimal manual coding. Features include project scaffolding, code generation, requirement analysis, and deployment automation, making web development faster and more efficient.
+>>>>>>> origin/main
